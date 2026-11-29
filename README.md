@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0451-sort-characters-by-frequency) |
+| [0567-permutation-in-string](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0567-permutation-in-string) |
 | [0720-longest-word-in-dictionary](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0720-longest-word-in-dictionary) |
 | [0767-reorganize-string](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0767-reorganize-string) |
 | [0791-custom-sort-string](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0791-custom-sort-string) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0349-intersection-of-two-arrays) |
 | [0443-string-compression](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0443-string-compression) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0524-longest-word-in-dictionary-through-deleting) |
+| [0567-permutation-in-string](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0647-palindromic-substrings) |
 | [0821-shortest-distance-to-a-character](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0821-shortest-distance-to-a-character) |
 | [0905-sort-array-by-parity](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0905-sort-array-by-parity) |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0459-repeated-substring-pattern) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0524-longest-word-in-dictionary-through-deleting) |
+| [0567-permutation-in-string](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0647-palindromic-substrings) |
 | [0709-to-lower-case](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0709-to-lower-case) |
 | [0720-longest-word-in-dictionary](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0720-longest-word-in-dictionary) |
@@ -316,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0567-permutation-in-string](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0904-fruit-into-baskets) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
