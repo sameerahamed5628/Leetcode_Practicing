@@ -1,12 +1,13 @@
 class Solution(object):
     def lengthOfLongestSubstring(self, s):
+        doop={}
         left=0
-        maxx=0
-        doop=[]
-        for i in range(len(s)):
-            while s[i] in doop:
-                doop.remove(s[left])
+        maax=0
+        for right in range(len(s)):
+            x=s[right]
+            while x in doop:
+                del doop[s[left]]
                 left+=1
-            doop.append(s[i])
-            maxx=max(maxx,i-left+1)
-        return maxx        
+            doop[x]=doop.get(x,0)+1
+            maax=max(maax,right-left+1)
+        return maax
