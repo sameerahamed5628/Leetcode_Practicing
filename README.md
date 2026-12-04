@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0217-contains-duplicate) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0142-linked-list-cycle-ii) |
 | [0165-compare-version-numbers](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0165-compare-version-numbers) |
 | [0189-rotate-array](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0234-palindrome-linked-list) |
@@ -383,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0092-reverse-linked-list-ii](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0234-palindrome-linked-list) |
 | [0707-design-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0707-design-linked-list) |
@@ -400,4 +403,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
