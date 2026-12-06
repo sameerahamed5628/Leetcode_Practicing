@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0075-sort-colors) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0141-linked-list-cycle) |
@@ -389,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0021-merge-two-sorted-lists) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0092-reverse-linked-list-ii](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0141-linked-list-cycle) |
