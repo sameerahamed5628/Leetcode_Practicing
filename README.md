@@ -416,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0328-odd-even-linked-list) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0707-design-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0876-middle-of-the-linked-list) |
 ## Stack
@@ -441,4 +442,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0146-lru-cache) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Depth-First Search
+|  |
+| ------- |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 <!---LeetCode Topics End-->
