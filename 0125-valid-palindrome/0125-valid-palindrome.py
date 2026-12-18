@@ -2,15 +2,17 @@ class Solution(object):
     def isPalindrome(self, s):
         pal=[]
         new=s.lower()
-        for ch in new:
-            if ch.isalnum():
-                pal.append(ch)
+        for x in new:
+            if x.isalnum():
+                pal.append(x)
         left=0
         right=len(pal)-1
         while left<right:
-            if pal[left]==pal[right]:
-                left+=1
-                right-=1
-            else:
+            if pal[left]!=pal[right]:
                 return False
+            left+=1
+            right-=1
         return True
+
+
+        
