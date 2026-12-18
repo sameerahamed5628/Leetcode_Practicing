@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1480-running-sum-of-1d-array) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1773-count-items-matching-a-rule](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1773-count-items-matching-a-rule) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/2559-count-vowel-strings-in-ranges) |
 ## Dynamic Programming
@@ -245,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0415-add-strings) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1759-count-number-of-homogenous-substrings](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1759-count-number-of-homogenous-substrings) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Newton's Method
 |  |
 | ------- |
@@ -319,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0387-first-unique-character-in-a-string) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -367,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0067-add-binary) |
 | [0415-add-strings](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0415-add-strings) |
 | [1260-shift-2d-grid](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1260-shift-2d-grid) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Z Algorithm
 |  |
 | ------- |
@@ -435,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0234-palindrome-linked-list) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
