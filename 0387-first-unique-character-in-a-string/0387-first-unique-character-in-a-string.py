@@ -1,12 +1,9 @@
 class Solution(object):
     def firstUniqChar(self, s):
-        entry={}
+        doop={}
         for x in s:
-            if x in entry:
-                entry[x]+=1
-            else:
-                entry[x]=1
-        for y in range(len(s)):
-            if entry[s[y]]==1:
-                return y
+            doop[x]=doop.get(x,0)+1
+        for x in range(len(s)):
+            if doop[s[x]]==1:
+                return x
         return -1
