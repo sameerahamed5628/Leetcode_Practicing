@@ -242,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0268-missing-number) |
+| [0390-elimination-game](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0390-elimination-game) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0415-add-strings) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -439,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0234-palindrome-linked-list) |
+| [0390-elimination-game](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/0390-elimination-game) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sameerahamed5628/Leetcode_Practicing/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Floyd's Cycle Finding Algorithm
 |  |
