@@ -8,4 +8,4 @@ class Solution(object):
             for word in strs[1:]:
                 if i>=len(word) or word[i]!=x:
                     return refer[:i]
-        return refer 
+        return refer
