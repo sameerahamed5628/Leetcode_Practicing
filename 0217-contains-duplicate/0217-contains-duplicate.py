@@ -4,6 +4,7 @@ class Solution(object):
         for x in nums:
             doop[x]=doop.get(x,0)+1
         for x in doop:
-            if doop.get(x)!=1:
+            if doop.get(x)>1:
                 return True
         return False
+        
