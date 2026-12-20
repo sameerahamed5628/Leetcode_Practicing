@@ -1,16 +1,13 @@
 class Solution(object):
     def frequencySort(self, s):
+        out=[]
         doop={}
         for x in s:
-            if x in doop:
-                doop[x]+=1
-            else:
-                doop[x]=1
-        out=[]
+            doop[x]=doop.get(x,0)+1
         while doop:
-            l=max(doop,key=doop.get)
-            n=doop[l]
-            for y in range(n):
-                out.append(l)
-            del doop[l]
+            x=max(doop,key=doop.get)
+            y=doop[x]
+            for _ in range(y):
+                out.append(x)
+            del doop[x]
         return "".join(out)
