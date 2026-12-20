@@ -7,19 +7,20 @@ class Solution(object):
     def rotateRight(self, head, k):
         if head is None or head.next is None:
             return head
+        count=0
         cur=head
-        size=0
         while cur is not None:
-            size+=1
+            count+=1
             cur=cur.next
-        n=k%size
-        for _ in range(n):
+            
+        k=k%count
+        for _ in range(k):
             cur=head
-            while cur.next.next is not None:
+            while cur.next is not None:
+                prev=cur
                 cur=cur.next
-            tail=cur
-            rot=tail.next
-            tail.next=None
+            rot=cur
+            prev.next=None
             rot.next=head
             head=rot
         return head
