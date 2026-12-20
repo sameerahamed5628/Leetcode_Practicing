@@ -1,26 +1,29 @@
 class Solution(object):
     def findAnagrams(self, s, p):
-        out=[]
-        n=len(p)
-        if len(s)<n:
+        if len(s)<len(p):
             return []
-        doop={}
+        out=[]
+        fix={}
         for x in p:
+            fix[x]=fix.get(x,0)+1
+
+        n=len(p)
+        left=0
+        doop={}
+        for right in range(n):
+            x=s[right]
             doop[x]=doop.get(x,0)+1
-        build={}
-        for y in range(n):
-            new=s[y]
-            build[new]=build.get(new,0)+1
-        if build==doop:
-            out.append(y-n+1)
-        
-        for z in range(n,len(s)):
-            slide=s[z]
-            build[slide]=build.get(slide,0)+1
-            left=s[z-n]
-            build[left]-=1
-            if build[left]==0:
-                del build[left]
-            if build==doop:
-                out.append(z-n+1)
+        if doop==fix:
+            out.append(left)
+
+        for right in range(n,len(s)):
+            x=s[right]
+            doop[x]=doop.get(x,0)+1
+            back=s[left]
+            doop[back]-=1
+            if doop[back]==0:
+                del doop[back]
+            left+=1
+            if doop==fix:
+                out.append(left)
         return out
