@@ -1,15 +1,12 @@
 class Solution(object):
     def minSubArrayLen(self, target, nums):
-        minn=len(nums)+1
-        start=0
-        summ=0
-        for i in range(len(nums)):
-            summ+=nums[i]
-            while summ>=target:
-                minn=min(minn,i-start+1)
-                summ-=nums[start]
-                start+=1
-                
-        if minn==len(nums)+1:
-            return 0
-        return minn
+        count=0
+        minn=float('inf')
+        left=0
+        for right in range(len(nums)):
+            count+=nums[right]
+            while count>=target:
+                minn=min(minn,right-left+1)
+                count-=nums[left]
+                left+=1
+        return 0 if minn==float('inf') else minn
