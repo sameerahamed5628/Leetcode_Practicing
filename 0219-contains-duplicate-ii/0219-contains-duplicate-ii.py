@@ -1,10 +1,10 @@
 class Solution(object):
     def containsNearbyDuplicate(self, nums, k):
-        slider=set()
+        seen={}
         for i in range(len(nums)):
-            if nums[i] in slider:
-                return True
-            slider.add(nums[i])
-            if len(slider)>k:
-                slider.remove(nums[i-k])
+            x=nums[i]
+            if x in seen:
+                if i - seen[x]<=k:
+                    return True
+            seen[x]=i
         return False
