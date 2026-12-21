@@ -6,24 +6,26 @@ class Solution(object):
         right=len(nums)-1
         while left<=right:
             mid=(left+right)//2
-            if nums[mid]==target:
+            x=nums[mid]
+            if x==target:
                 first=mid
                 right=mid-1
-            elif nums[mid]<target:
-                left=mid+1
-            else:
+            elif x>target:
                 right=mid-1
+            else:
+                left=mid+1
         if first==-1:
-            return[-1,-1]
+            return [first,last]
         left=0
         right=len(nums)-1
         while left<=right:
             mid=(left+right)//2
-            if nums[mid]==target:
+            x=nums[mid]
+            if x==target:
                 last=mid
                 left=mid+1
-            elif nums[mid]<target:
-                left=mid+1
-            else:
+            elif x>target:
                 right=mid-1
+            else:
+                left=mid+1
         return [first,last]
