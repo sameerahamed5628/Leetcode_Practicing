@@ -3,21 +3,16 @@ class Solution(object):
         place=0
         i=0
         while i<len(chars):
-            s=chars[i]
+            x=chars[i]
             count=0
-            while i<len(chars) and chars[i]==s:
+            while i<len(chars) and chars[i]==x:
                 count+=1
                 i+=1
-            chars[place]=s
+            chars[place]=x
             place+=1
             if count>1:
                 for x in str(count):
                     chars[place]=x
                     place+=1
-
         return place
-
         
-        
-                
-
