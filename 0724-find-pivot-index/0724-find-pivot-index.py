@@ -6,3 +6,4 @@ class Solution(object):
                 return i
             summ+=nums[i]
         return -1
+        
