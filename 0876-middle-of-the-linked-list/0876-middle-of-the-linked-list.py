@@ -11,3 +11,4 @@ class Solution(object):
             mid=mid.next
             end=end.next.next
         return mid
+        
