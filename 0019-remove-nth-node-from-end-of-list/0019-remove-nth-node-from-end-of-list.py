@@ -11,8 +11,9 @@ class Solution(object):
         while cur is not None:
             count+=1
             cur=cur.next
+        x=count-n
         cur=dummy
-        for _ in range(count-n-1):
+        for _ in range(x-1):
             cur=cur.next
         cur.next=cur.next.next
         return dummy.next
