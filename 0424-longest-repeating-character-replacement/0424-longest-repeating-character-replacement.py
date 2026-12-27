@@ -12,5 +12,3 @@ class Solution(object):
                 doop[s[left]]-=1
                 left+=1
         return len(s)-left
-
-        
