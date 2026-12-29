@@ -6,3 +6,4 @@ class Solution(object):
         for x in doop:
             if doop.get(x)==1:
                 return x
+        
