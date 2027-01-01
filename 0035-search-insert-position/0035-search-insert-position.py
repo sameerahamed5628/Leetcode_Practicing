@@ -7,8 +7,8 @@ class Solution(object):
             x=nums[mid]
             if x==target:
                 return mid
-            elif x<target:
-                left=mid+1
-            else:
+            elif x>target:
                 right=mid-1
+            else:
+                left=mid+1
         return left
